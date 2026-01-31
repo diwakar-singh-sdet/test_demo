@@ -1,0 +1,152 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: TESt_ContactChannel_Resource
+  title: TESt_ContactChannel_Resource
+  description: TESt_ContactChannel_Resource
+  tags: []
+  links:
+    - icon: jira
+      title: Jira
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: confluence
+      title: Confluence
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: leanix
+      title: Lean IX
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: slack
+      title: Slack
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: contact
+      title: Contact
+      url: https://qa.developer.cariad.digital/create-catalog
+spec:
+  owner: default/admins
+  type: network
+  dependsOn: []
+  dependencyOf: []
+  fullAccess: []
+  limitedAccess: []
+  blockedAccess: []
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: TEST_ContactChannel_System
+  title: TEST_ContactChannel_System
+  description: TEST_ContactChannel_System
+  tags: []
+  links:
+    - icon: jira
+      title: Jira
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: confluence
+      title: Confluence
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: leanix
+      title: Lean IX
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: slack
+      title: Slack
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: contact
+      title: Contact
+      url: https://qa.developer.cariad.digital/create-catalog
+  annotations: {}
+spec:
+  owner: default/backstage-owners
+  type: other
+  fullAccess: []
+  limitedAccess: []
+  blockedAccess: []
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: TEST_ContactChannel_API
+  title: TEST_ContactChannel_API
+  description: TEST_ContactChannel_API
+  tags: []
+  links:
+    - icon: contact
+      title: Contact
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: confluence
+      title: Confluence
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: leanix
+      title: Lean IX
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: slack
+      title: Slack
+      url: https://qa.developer.cariad.digital/create-catalog
+  annotations:
+    source-code-repo: https://qa.developer.cariad.digital/create-catalog
+spec:
+  owner: default/cat-owners
+  lifecycle: development
+  type: soap
+  definition:
+    $text: >-
+      https://github.com/cariad-dxp/developer-experience-react/blob/main/spec/public.yaml
+  fullAccess: []
+  limitedAccess: []
+  blockedAccess: []
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: TEST_ContactChannel_Comp
+  title: TEST_ContactChannel_Comp
+  description: TEST_ContactChannel_Comp
+  tags: []
+  links:
+    - icon: chat
+      title: Chat
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: jira
+      title: Jira
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: confluence
+      title: Confluence
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: slack
+      title: Slack123
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: contact
+      title: Contact
+      url: https://qa.developer.cariad.digital/create-catalog
+    - icon: chat
+      title: Test Link
+      url: http://test.com/tyest
+    - icon: contact
+      title: Support Email Entity
+      url: mailto:supportemail@test.com
+    - icon: slack
+      title: Slack Support Entity
+      url: https://cariad.enterprise.slack.com/archives/C06PBU6UPPW
+    - icon: chat
+      title: Support Channel
+      url: https://devstack.vwgroup.com/jira/servicedesk/customer/portal/251
+    - title: Internal Ticket 1
+      icon: help
+      url: https://myserveprod.service-now.com/12345
+    - icon: chat
+      title: Internal ticket 2
+      url: https://sc3.vwgroup.com/12345
+  annotations: {}
+spec:
+  owner: default/digitaltwin-owners
+  lifecycle: development
+  type: tool
+  providesApis: []
+  consumesApis: []
+  dependsOn: []
+  dependencyOf: []
+  fullAccess: []
+  limitedAccess: []
+  blockedAccess: []
